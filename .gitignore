@@ -1,0 +1,52 @@
+# Environment & secrets
+.env
+.env.local
+firebase-credentials.json
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Data
+data/*.db
+data/*.parquet
+data/*.csv
+*.duckdb
+*.duckdb.wal
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Streamlit
+.streamlit/
+
+# Local agent / IDE state
+.claude/
+
+# Calibration artifacts (only SuperAstro is part of this snapshot)
+calibration_runs/loop_health_healthflex_v2/
+calibration_runs/test_flow/
+
+# Other product flows (not in scope for calibration_apriori snapshot)
+product_flow/blink_money/
+product_flow/loop_health/
+
+# Generated calibration reports
+CALIBRATION_REPORT_*.pdf

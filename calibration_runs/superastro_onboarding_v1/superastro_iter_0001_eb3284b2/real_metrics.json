@@ -1,0 +1,132 @@
+{
+  "mobile_number": {
+    "node_id": "mobile_number",
+    "drop_off_rate_pct": 7.894736842105263,
+    "avg_time_on_screen_seconds": 8.5,
+    "conversion_rate_pct": null,
+    "choice_distribution": {
+      "CONTINUE": 0.9211,
+      "DROP_OFF": 0.0789
+    },
+    "sample_size": 76,
+    "source": "csv",
+    "observed_at": "2026-04-11 11:40:56.126705"
+  },
+  "otp_verify": {
+    "node_id": "otp_verify",
+    "drop_off_rate_pct": 1.4285714285714286,
+    "avg_time_on_screen_seconds": 6.0,
+    "conversion_rate_pct": null,
+    "choice_distribution": {
+      "CONTINUE": 0.9857,
+      "DROP_OFF": 0.0143
+    },
+    "sample_size": 70,
+    "source": "csv",
+    "observed_at": "2026-04-11 11:40:56.126705"
+  },
+  "name_input": {
+    "node_id": "name_input",
+    "drop_off_rate_pct": 0.0,
+    "avg_time_on_screen_seconds": 5.0,
+    "conversion_rate_pct": null,
+    "choice_distribution": {
+      "CONTINUE": 1.0,
+      "DROP_OFF": 0.0
+    },
+    "sample_size": 69,
+    "source": "csv",
+    "observed_at": "2026-04-11 11:40:56.126705"
+  },
+  "gender_select": {
+    "node_id": "gender_select",
+    "drop_off_rate_pct": 1.4492753623188406,
+    "avg_time_on_screen_seconds": 3.0,
+    "conversion_rate_pct": null,
+    "choice_distribution": {
+      "CONTINUE": 0.9855,
+      "DROP_OFF": 0.0145
+    },
+    "sample_size": 69,
+    "source": "csv",
+    "observed_at": "2026-04-11 11:40:56.126705"
+  },
+  "marital_status": {
+    "node_id": "marital_status",
+    "drop_off_rate_pct": 2.941176470588235,
+    "avg_time_on_screen_seconds": 3.0,
+    "conversion_rate_pct": null,
+    "choice_distribution": {
+      "CONTINUE": 0.9706,
+      "DROP_OFF": 0.0294
+    },
+    "sample_size": 68,
+    "source": "csv",
+    "observed_at": "2026-04-11 11:40:56.126705"
+  },
+  "dob_picker": {
+    "node_id": "dob_picker",
+    "drop_off_rate_pct": 3.0303030303030303,
+    "avg_time_on_screen_seconds": 12.0,
+    "conversion_rate_pct": null,
+    "choice_distribution": {
+      "CONTINUE": 0.9697,
+      "DROP_OFF": 0.0303
+    },
+    "sample_size": 66,
+    "source": "csv",
+    "observed_at": "2026-04-11 11:40:56.126705"
+  },
+  "time_of_birth": {
+    "node_id": "time_of_birth",
+    "drop_off_rate_pct": 3.125,
+    "avg_time_on_screen_seconds": 10.5,
+    "conversion_rate_pct": null,
+    "choice_distribution": {
+      "CONTINUE": 0.9688,
+      "DROP_OFF": 0.0312
+    },
+    "sample_size": 64,
+    "source": "csv",
+    "observed_at": "2026-04-11 11:40:56.126705"
+  },
+  "place_of_birth": {
+    "node_id": "place_of_birth",
+    "drop_off_rate_pct": 4.838709677419355,
+    "avg_time_on_screen_seconds": 10.0,
+    "conversion_rate_pct": null,
+    "choice_distribution": {
+      "CONTINUE": 0.9516,
+      "DROP_OFF": 0.0484
+    },
+    "sample_size": 62,
+    "source": "csv",
+    "observed_at": "2026-04-11 11:40:56.126705"
+  },
+  "journey_purpose": {
+    "node_id": "journey_purpose",
+    "drop_off_rate_pct": 6.779661016949152,
+    "avg_time_on_screen_seconds": 7.0,
+    "conversion_rate_pct": null,
+    "choice_distribution": {
+      "CONTINUE": 0.9322,
+      "DROP_OFF": 0.0678
+    },
+    "sample_size": 59,
+    "source": "csv",
+    "observed_at": "2026-04-11 11:40:56.126705"
+  },
+  "ai_chat": {
+    "node_id": "ai_chat",
+    "drop_off_rate_pct": 10.909090909090908,
+    "avg_time_on_screen_seconds": 26.0,
+    "conversion_rate_pct": 64.47368421052632,
+    "choice_distribution": {
+      "CONTINUE": 0.8909,
+      "DROP_OFF": 0.1091
+    },
+    "sample_size": 55,
+    "source": "csv",
+    "observed_at": "2026-04-11 11:40:56.126705"
+  }
+}

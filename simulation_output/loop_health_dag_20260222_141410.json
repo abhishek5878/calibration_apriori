@@ -1,0 +1,208 @@
+{
+  "simulation_metadata": {
+    "flow_id": "loop_health_healthflex_v1",
+    "flow_name": "Loop Health – Healthflex Enrollment Flow",
+    "timestamp": "2026-02-22T14:14:10.852067",
+    "persona_uuid": "3f864be7-1813-46e7-82cc-04549acee9a8"
+  },
+  "persona": {
+    "uuid": "3f864be7-1813-46e7-82cc-04549acee9a8",
+    "occupation": "Software Engineer",
+    "age": 29,
+    "sex": "Male",
+    "location": "Bengaluru Urban, Karnataka",
+    "monthly_income_inr": 120000,
+    "digital_literacy": 8,
+    "purchasing_power_tier": "Mid",
+    "financial_risk_tolerance": "Low",
+    "professional_persona": "Rohan works as a backend software engineer at a mid-size SaaS startup in Bengaluru. He has 5 years of experience, earns ₹1,20,000/month in-hand, and manages a team of 2 interns. He is pragmatic about money – he tracks expenses on a spreadsheet, maxes his 80C via PPF, and is skeptical of any recurring financial commitment without clear ROI. He is married with a 1-year-old daughter. His parents live in Mysuru and are in good health. He knows about health insurance in principle but has never enrolled in a corporate plan before – he relied on his parents' policy until last year.",
+    "cultural_background": "Rohan is from a middle-class Brahmin family. His upbringing emphasized frugality – his father retired as a school headmaster. He respects value-for-money purchases and feels mild guilt about luxury spends like gym memberships."
+  },
+  "journey": {
+    "persona_uuid": "3f864be7-1813-46e7-82cc-04549acee9a8",
+    "flow_id": "loop_health_healthflex_v1",
+    "path_taken": [
+      "welcome",
+      "features",
+      "registration_intro",
+      "plan_selection",
+      "plan_confirmed_silver",
+      "cult_silver",
+      "checkout_silver"
+    ],
+    "completed_flow": false,
+    "dropped_off_at_node": "checkout_silver",
+    "drop_off_reason": "The total cost and monthly EMI are higher than expected for my income level",
+    "total_time_seconds": 540,
+    "key_selections": {
+      "plan": "Silver",
+      "plan_detail": "Silver – ₹7.5 Lakh cover. ₹4,855/year paid by you. Covers Self + Spouse + 2 Kids (family of 4). Better rooms, maternity ₹1L, LASIK surgery included.",
+      "addon": "None (skipped add-ons)",
+      "enrollment": "ABANDONED at checkout"
+    },
+    "final_price_inr": "₹20,855,",
+    "overall_monologue": "When I first saw the offer of unlimited healthcare from top doctors, I was genuinely curious. The idea of having access to such high-quality medical care was definitely appealing. As I navigated through the enrollment flow, I appreciated the clarity and ease of registration. The option to choose between different health insurance plans made me pause for a moment. I was initially drawn to the Diamond plan but reconsidered due to the higher cost.\n\nThe Silver plan seemed like a good balance between coverage and affordability, so I went ahead with that. However, when I reached the review and confirm screen and saw the total cost, my concerns grew. The monthly EMI was higher than I had anticipated, and it made me question if it was a wise financial decision for me at this time. Ultimately, I decided to drop off at the checkout stage because the cost was beyond what I was comfortable with given my income level.\n\nLooking back, I appreciate Loop Health's offerings, but the pricing ultimately did not align with my current financial situation. The enrollment process was smooth and straightforward, but the high cost at the end made me rethink my decision. I may revisit the option in the future when my financial circumstances are more stable.",
+    "metadata": {},
+    "decisions": [
+      {
+        "node_id": "welcome",
+        "view_name": "Welcome – Unlimited Healthcare from Top 10% Doctors",
+        "node_type": "LINEAR",
+        "step_type": "MANDATORY",
+        "selected_choice": "CONTINUE",
+        "decision_outcome": "CONTINUE",
+        "next_node_id": "features",
+        "selected_option_detail": "Proceeding to learn more about the unlimited healthcare benefit from top 10% doctors",
+        "reasoning": "As a software engineer with a mid purchasing power, I prioritize my health and value preventive care. I want to explore the details before making a decision.",
+        "internal_monologue": "This welcome screen looks promising with the offer of unlimited healthcare from top doctors. I wish there was more clarity on the pricing and the process after clicking 'Next'. But the idea of preventive care is appealing, so I'll continue for now.",
+        "drop_off_reason": null,
+        "trust_score": 7,
+        "clarity_score": 6,
+        "value_perception_score": 8,
+        "emotional_state": "Curious",
+        "time_spent_seconds": 60,
+        "friction_points": [
+          "Lack of pricing information",
+          "Uncertainty about the next steps"
+        ],
+        "prior_context_summary": "Journey so far: This is the first screen."
+      },
+      {
+        "node_id": "features",
+        "view_name": "Family Coverage Features",
+        "node_type": "LINEAR",
+        "step_type": "MANDATORY",
+        "selected_choice": "CONTINUE",
+        "decision_outcome": "CONTINUE",
+        "next_node_id": "registration_intro",
+        "selected_option_detail": "Proceeding to the next slide to continue the enrollment process",
+        "reasoning": "I want to explore more about the unlimited healthcare benefits from top doctors and understand the full coverage before making a decision.",
+        "internal_monologue": "The claims support service seems helpful, especially with 24x7 availability of experts. I wish there were more details on the qualifications of these experts. But I'm curious to see what else HealthFlex offers.",
+        "drop_off_reason": null,
+        "trust_score": 7,
+        "clarity_score": 8,
+        "value_perception_score": 7,
+        "emotional_state": "Curious",
+        "time_spent_seconds": 60,
+        "friction_points": [
+          "Lack of details on expert qualifications"
+        ],
+        "prior_context_summary": "Journey so far (your prior selections and reactions):\n  • welcome: Proceeding to learn more about the unlimited healthcare benefit from top 10% doctors"
+      },
+      {
+        "node_id": "registration_intro",
+        "view_name": "Easy Registration – Get Started",
+        "node_type": "LINEAR",
+        "step_type": "MANDATORY",
+        "selected_choice": "CONTINUE",
+        "decision_outcome": "CONTINUE",
+        "next_node_id": "plan_selection",
+        "selected_option_detail": "Proceeding with the enrollment process to start family healthcare coverage",
+        "reasoning": "I value peace of mind for my family and myself, and this screen promises a quick and easy registration process. I'm willing to invest a few minutes for potential benefits.",
+        "internal_monologue": "This screen looks straightforward, and the promise of quick enrollment is appealing. I briefly thought about wanting to see pricing information, but the focus on ease and peace of mind convinced me to continue.",
+        "drop_off_reason": null,
+        "trust_score": 8,
+        "clarity_score": 9,
+        "value_perception_score": 7,
+        "emotional_state": "Curious",
+        "time_spent_seconds": 60,
+        "friction_points": [
+          "Desire for pricing information"
+        ],
+        "prior_context_summary": "Journey so far (your prior selections and reactions):\n  • welcome: Proceeding to learn more about the unlimited healthcare benefit from top 10% doctors\n  • features: Proceeding to the next slide to continue the enrollment process"
+      },
+      {
+        "node_id": "plan_selection",
+        "view_name": "Choose Your Health Insurance Plan – 4 Options",
+        "node_type": "BRANCH",
+        "step_type": "MANDATORY",
+        "selected_choice": "Silver",
+        "decision_outcome": "BRANCH:Silver",
+        "next_node_id": "plan_confirmed_silver",
+        "selected_option_detail": "Silver – ₹7.5 Lakh cover. ₹4,855/year paid by you. Covers Self + Spouse + 2 Kids (family of 4). Better rooms, maternity ₹1L, LASIK surgery included.",
+        "reasoning": "I chose the Silver plan as it offers a higher coverage of ₹7.5 Lakh at a reasonable annual cost of ₹4,855. The coverage for my family of 4 seems comprehensive with additional benefits like better rooms and coverage for LASIK surgery.",
+        "internal_monologue": "I was tempted by the Diamond plan for its top-tier benefits, but the higher annual cost made me reconsider. The Silver plan seems like a good balance of coverage and cost for my family's healthcare needs.",
+        "drop_off_reason": null,
+        "trust_score": 8,
+        "clarity_score": 7,
+        "value_perception_score": 8,
+        "emotional_state": "Content",
+        "time_spent_seconds": 60,
+        "friction_points": [
+          "Decision paralysis due to multiple plan options",
+          "Balancing coverage needs with affordability"
+        ],
+        "prior_context_summary": "Journey so far (your prior selections and reactions):\n  • welcome: Proceeding to learn more about the unlimited healthcare benefit from top 10% doctors\n  • features: Proceeding to the next slide to continue the enrollment process\n  • registration_intro: Proceeding with the enrollment process to start family healthcare coverage"
+      },
+      {
+        "node_id": "plan_confirmed_silver",
+        "view_name": "Silver Plan Selected – To Pay ₹4,855 / year",
+        "node_type": "LINEAR",
+        "step_type": "MANDATORY",
+        "selected_choice": "CONTINUE",
+        "decision_outcome": "CONTINUE",
+        "next_node_id": "cult_silver",
+        "selected_option_detail": "Proceeding with the enrollment process to explore optional wellness add-ons",
+        "reasoning": "I have already evaluated the Silver plan and found it to be a cost-effective option with good coverage for my family. I am now curious to see if there are any additional wellness benefits that could be beneficial.",
+        "internal_monologue": "The Silver plan seems reasonable and within my budget, plus the coverage is quite comprehensive. I wonder if the optional wellness add-ons will provide extra value for the money. Let's see if there are any fitness or preventive care benefits that could be useful.",
+        "drop_off_reason": null,
+        "trust_score": 8,
+        "clarity_score": 9,
+        "value_perception_score": 8,
+        "emotional_state": "Curious",
+        "time_spent_seconds": 60,
+        "friction_points": [
+          "Complex maternity coverage terms",
+          "Unfamiliar terms like 'SI' and 'IPD basis'"
+        ],
+        "prior_context_summary": "Journey so far (your prior selections and reactions):\n  • welcome: Proceeding to learn more about the unlimited healthcare benefit from top 10% doctors\n  • features: Proceeding to the next slide to continue the enrollment process\n  • registration_intro: Proceeding with the enrollment process to start family healthcare coverage\n  • plan_selection: Silver – ₹7.5 Lakh cover. ₹4,855/year paid by you. Covers Self + Spouse + 2 Kids (family of 4). Better rooms, maternity ₹1L, LASIK surgery included."
+      },
+      {
+        "node_id": "cult_silver",
+        "view_name": "Add-Ons – Wellness Benefits (Silver plan path)",
+        "node_type": "OPTIONAL_JUNCTION",
+        "step_type": "OPTIONAL",
+        "selected_choice": "SKIP",
+        "decision_outcome": "CONTINUE",
+        "next_node_id": "checkout_silver",
+        "selected_option_detail": "Skipping add-ons and proceeding with Silver base price ₹4,855",
+        "reasoning": "I choose to skip the wellness benefits as the Cult Elite membership nearly quadruples the total cost. I believe the base Silver plan already provides decent coverage for my family.",
+        "internal_monologue": "I was tempted by the Cult Elite membership, but the high cost made me pause. I quickly calculated that it's a significant addition to my monthly expenses, so I decided to stick with the more affordable Silver base plan.",
+        "drop_off_reason": null,
+        "trust_score": 7,
+        "clarity_score": 8,
+        "value_perception_score": 6,
+        "emotional_state": "Pragmatic",
+        "time_spent_seconds": 60,
+        "friction_points": [
+          "Confusion on pricing structures",
+          "Clarity on the benefits of different memberships"
+        ],
+        "prior_context_summary": "Journey so far (your prior selections and reactions):\n  • welcome: Proceeding to learn more about the unlimited healthcare benefit from top 10% doctors\n  • features: Proceeding to the next slide to continue the enrollment process\n  • registration_intro: Proceeding with the enrollment process to start family healthcare coverage\n  • plan_selection: Silver – ₹7.5 Lakh cover. ₹4,855/year paid by you. Covers Self + Spouse + 2 Kids (family of 4). Better rooms, maternity ₹1L, LASIK surgery included.\n  • plan_confirmed_silver: Proceeding with the enrollment process to explore optional wellness add-ons"
+      },
+      {
+        "node_id": "checkout_silver",
+        "view_name": "Review & Confirm – Silver + Cult Elite = ₹20,855 Checkout",
+        "node_type": "TERMINAL",
+        "step_type": "MANDATORY",
+        "selected_choice": "DROP_OFF",
+        "decision_outcome": "DROP_OFF",
+        "next_node_id": null,
+        "selected_option_detail": "Abandoning the enrollment process",
+        "reasoning": "The total premium amount of ₹20,855 and the monthly EMI of ₹6,952 are higher than I anticipated, especially with my mid-level income. I need to reconsider my budget and priorities before committing to this expense.",
+        "internal_monologue": "This is a significant financial commitment, and the monthly EMI is quite high. I was ready to invest in my family's health, but this cost is beyond what I had mentally prepared for. I need to ensure this decision aligns with my financial goals and responsibilities.",
+        "drop_off_reason": "The total cost and monthly EMI are higher than expected for my income level",
+        "trust_score": 8,
+        "clarity_score": 9,
+        "value_perception_score": 6,
+        "emotional_state": "Concerned",
+        "time_spent_seconds": 180,
+        "friction_points": [
+          "Total premium amount higher than expected",
+          "Monthly EMI commitment is substantial"
+        ],
+        "prior_context_summary": "Journey so far (your prior selections and reactions):\n  • welcome: Proceeding to learn more about the unlimited healthcare benefit from top 10% doctors\n  • features: Proceeding to the next slide to continue the enrollment process\n  • registration_intro: Proceeding with the enrollment process to start family healthcare coverage\n  • plan_selection: Silver – ₹7.5 Lakh cover. ₹4,855/year paid by you. Covers Self + Spouse + 2 Kids (family of 4). Better rooms, maternity ₹1L, LASIK surgery included.\n  • plan_confirmed_silver: Proceeding with the enrollment process to explore optional wellness add-ons\n  • cult_silver: Skipping add-ons and proceeding with Silver base price ₹4,855"
+      }
+    ]
+  }
+}

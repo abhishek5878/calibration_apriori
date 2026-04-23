@@ -1,0 +1,483 @@
+{
+  "run_id": "superastro_iter_0001_380aa3c5",
+  "flow_id": "superastro_onboarding_v1",
+  "iteration": 1,
+  "convergence_metric": 3.54,
+  "converged": true,
+  "overall_bias": "converged",
+  "critical_nodes": [],
+  "moderate_nodes": [
+    "dob_picker",
+    "journey_purpose"
+  ],
+  "ok_nodes": [
+    "time_of_birth",
+    "gender_select",
+    "marital_status",
+    "ai_chat",
+    "name_input",
+    "mobile_number",
+    "otp_verify",
+    "place_of_birth"
+  ],
+  "skipped_nodes": [],
+  "params_applied": {
+    "scoring_anchor_offsets": {
+      "dob_picker": {
+        "trust_offset": 0.22,
+        "value_offset": 0.08,
+        "clarity_offset": 0.15
+      },
+      "mobile_number": {
+        "trust_offset": 0.32,
+        "value_offset": 0.26,
+        "clarity_offset": 0.22
+      },
+      "journey_purpose": {
+        "trust_offset": 0.56,
+        "value_offset": 0.34,
+        "clarity_offset": 0.41
+      },
+      "time_of_birth": {
+        "trust_offset": 0.24,
+        "value_offset": 0.19,
+        "clarity_offset": 0.17
+      },
+      "ai_chat": {
+        "trust_offset": 0.26,
+        "value_offset": 0.22,
+        "clarity_offset": 0.18
+      }
+    },
+    "emotion_context_hints": {
+      "mobile_number": "EMOTION CONTEXT FOR THIS SCREEN (derived from real user analytics):\n  Real users navigate this screen comfortably — the design and messaging address most concerns upfront. Your anxieties from prior screens may ease here.\n  Common real-user friction at this screen: WhatsApp/UPI identity at risk — not comfortable sharing; Linking phone number to astrology app creates social stigma anxiety.\n  Calibrate your emotional_state, trust_score, clarity_score, and value_perception_score to reflect this authentic user experience before scoring.",
+      "otp_verify": "EMOTION CONTEXT FOR THIS SCREEN (derived from real user analytics):\n  Real users navigate this screen comfortably — the design and messaging address most concerns upfront. Your anxieties from prior screens may ease here.\n  Common real-user friction at this screen: OTP delay frustrating; SMS not received.\n  Calibrate your emotional_state, trust_score, clarity_score, and value_perception_score to reflect this authentic user experience before scoring.",
+      "name_input": "EMOTION CONTEXT FOR THIS SCREEN (derived from real user analytics):\n  Real users navigate this screen comfortably — the design and messaging address most concerns upfront. Your anxieties from prior screens may ease here.\n  Common real-user friction at this screen: Expected chat immediately; Surprised onboarding is multi-step.\n  Calibrate your emotional_state, trust_score, clarity_score, and value_perception_score to reflect this authentic user experience before scoring.",
+      "gender_select": "EMOTION CONTEXT FOR THIS SCREEN (derived from real user analytics):\n  Real users navigate this screen comfortably — the design and messaging address most concerns upfront. Your anxieties from prior screens may ease here.\n  Common real-user friction at this screen: Binary-only options feel exclusionary.\n  Calibrate your emotional_state, trust_score, clarity_score, and value_perception_score to reflect this authentic user experience before scoring.",
+      "marital_status": "EMOTION CONTEXT FOR THIS SCREEN (derived from real user analytics):\n  Real users navigate this screen comfortably — the design and messaging address most concerns upfront. Your anxieties from prior screens may ease here.\n  Common real-user friction at this screen: 'Separated' option missing; Suspicious of data use for targeting.\n  Calibrate your emotional_state, trust_score, clarity_score, and value_perception_score to reflect this authentic user experience before scoring.",
+      "time_of_birth": "EMOTION CONTEXT FOR THIS SCREEN (derived from real user analytics):\n  Real users navigate this screen comfortably — the design and messaging address most concerns upfront. Your anxieties from prior screens may ease here.\n  Common real-user friction at this screen: Don't know exact birth time, no approximate option; Unsure whether to use IST or current timezone.\n  Calibrate your emotional_state, trust_score, clarity_score, and value_perception_score to reflect this authentic user experience before scoring.",
+      "journey_purpose": "EMOTION CONTEXT FOR THIS SCREEN (derived from real user analytics):\n  Real users are somewhat more cautious here than the screen might suggest. A mild hesitation or check-in with yourself is authentic.\n  Real users find this screen clearer than similar flows. The design communicates intent well; your clarity score should reflect that.\n  Common real-user friction at this screen: Only 3 options: Marriage/Career/Relationship — my concern is health; 9 screens of onboarding to reach this narrow option list.\n  Calibrate your emotional_state, trust_score, clarity_score, and value_perception_score to reflect this authentic user experience before scoring.",
+      "ai_chat": "EMOTION CONTEXT FOR THIS SCREEN (derived from real user analytics):\n  Real users are somewhat more cautious here than the screen might suggest. A mild hesitation or check-in with yourself is authentic.\n  Common real-user friction at this screen: Generic Rahu/Saturn planetary analysis doesn't answer 'Does he miss me?'; Expected personalised advice, got generic transit report.\n  Calibrate your emotional_state, trust_score, clarity_score, and value_perception_score to reflect this authentic user experience before scoring."
+    },
+    "completion_rate_target": 64.5,
+    "persona_mix_hint": "— NOTE: Based on real analytics data, actual users complete more than simulated. Skew toward pragmatic, goal-oriented personas. Include more Pragmatists. Reduce heavy Skeptic representation.",
+    "tribe_score_overrides": {},
+    "content_hashes": {
+      "mobile_number": "a0b73d065750e784",
+      "otp_verify": "df061938d788401c",
+      "name_input": "40b571ea87fc0fdb",
+      "gender_select": "cbe837bc2404a05f",
+      "marital_status": "e9dfe18e595e2c7b",
+      "dob_picker": "8019d5080752d3aa",
+      "time_of_birth": "1be901562ebb223e",
+      "place_of_birth": "d495b209fc1cac9c",
+      "journey_purpose": "7914446408d85174",
+      "ai_chat": "0adf593aa6e3291d"
+    }
+  },
+  "params_after": {
+    "scoring_anchor_offsets": {
+      "dob_picker": {
+        "trust_offset": 0.22,
+        "value_offset": 0.15,
+        "clarity_offset": 0.15
+      },
+      "mobile_number": {
+        "trust_offset": 0.32,
+        "value_offset": 0.26,
+        "clarity_offset": 0.22
+      },
+      "journey_purpose": {
+        "trust_offset": 0.56,
+        "value_offset": 0.41,
+        "clarity_offset": 0.41
+      },
+      "time_of_birth": {
+        "trust_offset": 0.24,
+        "value_offset": 0.19,
+        "clarity_offset": 0.17
+      },
+      "ai_chat": {
+        "trust_offset": 0.26,
+        "value_offset": 0.22,
+        "clarity_offset": 0.18
+      }
+    },
+    "emotion_context_hints": {
+      "mobile_number": "EMOTION CONTEXT FOR THIS SCREEN (derived from real user analytics):\n  Real users navigate this screen comfortably — the design and messaging address most concerns upfront. Your anxieties from prior screens may ease here.\n  Common real-user friction at this screen: WhatsApp/UPI identity at risk — not comfortable sharing; Linking phone number to astrology app creates social stigma anxiety.\n  Calibrate your emotional_state, trust_score, clarity_score, and value_perception_score to reflect this authentic user experience before scoring.",
+      "otp_verify": "EMOTION CONTEXT FOR THIS SCREEN (derived from real user analytics):\n  Real users navigate this screen comfortably — the design and messaging address most concerns upfront. Your anxieties from prior screens may ease here.\n  Common real-user friction at this screen: OTP delay frustrating; SMS not received.\n  Calibrate your emotional_state, trust_score, clarity_score, and value_perception_score to reflect this authentic user experience before scoring.",
+      "name_input": "EMOTION CONTEXT FOR THIS SCREEN (derived from real user analytics):\n  Real users navigate this screen comfortably — the design and messaging address most concerns upfront. Your anxieties from prior screens may ease here.\n  Common real-user friction at this screen: Expected chat immediately; Surprised onboarding is multi-step.\n  Calibrate your emotional_state, trust_score, clarity_score, and value_perception_score to reflect this authentic user experience before scoring.",
+      "gender_select": "EMOTION CONTEXT FOR THIS SCREEN (derived from real user analytics):\n  Real users navigate this screen comfortably — the design and messaging address most concerns upfront. Your anxieties from prior screens may ease here.\n  Common real-user friction at this screen: Binary-only options feel exclusionary.\n  Calibrate your emotional_state, trust_score, clarity_score, and value_perception_score to reflect this authentic user experience before scoring.",
+      "marital_status": "EMOTION CONTEXT FOR THIS SCREEN (derived from real user analytics):\n  Real users navigate this screen comfortably — the design and messaging address most concerns upfront. Your anxieties from prior screens may ease here.\n  Common real-user friction at this screen: 'Separated' option missing; Suspicious of data use for targeting.\n  Calibrate your emotional_state, trust_score, clarity_score, and value_perception_score to reflect this authentic user experience before scoring.",
+      "time_of_birth": "EMOTION CONTEXT FOR THIS SCREEN (derived from real user analytics):\n  Real users navigate this screen comfortably — the design and messaging address most concerns upfront. Your anxieties from prior screens may ease here.\n  Common real-user friction at this screen: Don't know exact birth time, no approximate option; Unsure whether to use IST or current timezone.\n  Calibrate your emotional_state, trust_score, clarity_score, and value_perception_score to reflect this authentic user experience before scoring.",
+      "journey_purpose": "EMOTION CONTEXT FOR THIS SCREEN (derived from real user analytics):\n  Real users are somewhat more cautious here than the screen might suggest. A mild hesitation or check-in with yourself is authentic.\n  Real users find this screen clearer than similar flows. The design communicates intent well; your clarity score should reflect that.\n  Common real-user friction at this screen: Only 3 options: Marriage/Career/Relationship — my concern is health; 9 screens of onboarding to reach this narrow option list.\n  Calibrate your emotional_state, trust_score, clarity_score, and value_perception_score to reflect this authentic user experience before scoring.",
+      "ai_chat": "EMOTION CONTEXT FOR THIS SCREEN (derived from real user analytics):\n  Real users are somewhat more cautious here than the screen might suggest. A mild hesitation or check-in with yourself is authentic.\n  Common real-user friction at this screen: Generic Rahu/Saturn planetary analysis doesn't answer 'Does he miss me?'; Expected personalised advice, got generic transit report.\n  Calibrate your emotional_state, trust_score, clarity_score, and value_perception_score to reflect this authentic user experience before scoring."
+    },
+    "completion_rate_target": 64.5,
+    "persona_mix_hint": "— NOTE: Based on real analytics data, actual users complete more than simulated. Skew toward pragmatic, goal-oriented personas. Include more Pragmatists. Reduce heavy Skeptic representation.",
+    "tribe_score_overrides": {},
+    "content_hashes": {}
+  },
+  "mapping_report": {
+    "total_events": 864,
+    "mapped_events": 864,
+    "unmapped_events": 0,
+    "exact_matched_types": [
+      "chat_started",
+      "dob_viewed",
+      "gender_viewed",
+      "marital_viewed",
+      "mobile_number_viewed",
+      "name_viewed",
+      "onboarding_complete",
+      "otp_viewed",
+      "place_viewed",
+      "purpose_viewed",
+      "time_viewed"
+    ],
+    "fuzzy_matches": [],
+    "unmapped_types": [],
+    "nodes_with_data": [
+      "ai_chat",
+      "dob_picker",
+      "flow_complete",
+      "gender_select",
+      "journey_purpose",
+      "marital_status",
+      "mobile_number",
+      "name_input",
+      "otp_verify",
+      "place_of_birth",
+      "time_of_birth"
+    ]
+  },
+  "num_journeys": 60,
+  "num_completions": 27,
+  "sim_completion_rate_pct": 45.0,
+  "calibration_mode": "proportional",
+  "batch_consistency": 0.8668,
+  "mean_mechanism_overlap": 1.0,
+  "stability": {
+    "batch_rates": [
+      50.0,
+      40.0,
+      40.0
+    ],
+    "mean_completion_pct": 43.3,
+    "batch_consistency": 0.8668,
+    "completion_rate_ci95_halfwidth_pct": 6.53,
+    "n_batches": 3
+  },
+  "coherence": {
+    "overall_coherence_score": 0.9374,
+    "per_hypothesis_pass_rate": {
+      "h1_trust_monotonicity": 0.8287,
+      "h2_friction_per_screen": 1.0,
+      "h3_emotional_direction": 0.9867,
+      "h4_archetype_differentiation": 1.0
+    },
+    "incoherent_journey_ids": [],
+    "num_journeys_analyzed": 60,
+    "num_drop_offs": 33,
+    "num_completions": 27,
+    "mean_friction_per_screen_drop_offs": 1.0,
+    "mean_friction_per_screen_completers": 1.0,
+    "archetype_differentiation_score": 1.0,
+    "narrative": "Intra-trajectory coherence: 94% (excellent). H1 (trust trend): 83% — trust trends correctly predict exits. H2 (friction/screen): 100% — drop-offs show 1.00 pts/screen vs 1.00 for completers. H3 (emotional direction): 99% — emotional exits and completions are directionally consistent. H4 (archetype differentiation): 100% — archetypes make meaningfully different decisions at friction nodes."
+  },
+  "behavioral_fidelity": {
+    "fidelity_pct": 80.4,
+    "grade": "B+",
+    "grade_label": "High fidelity",
+    "component_scores": {
+      "decision_alignment": 0.8775,
+      "trajectory_coherence": 0.9374,
+      "inter_run_stability": 0.8793,
+      "holdout_validation": 0.288
+    },
+    "component_notes": {
+      "decision_alignment": "Action probability fidelity 88% — sim closely matches real choice distributions.",
+      "trajectory_coherence": "Intra-trajectory coherence 94% — behavioral sequences are internally consistent.",
+      "inter_run_stability": "Batch consistency 87%, CI half-width ±6.5pp — results are highly reproducible.",
+      "holdout_validation": "Held-out CALIB Δ 7.1pp vs threshold 5.0pp — poor generalisation — model may be overfitting to training sessions."
+    },
+    "effective_weights": {
+      "inter_run_stability": 0.2,
+      "decision_alignment": 0.4,
+      "holdout_validation": 0.15,
+      "trajectory_coherence": 0.25
+    },
+    "blok_comparison": "Apriori achieves 80% behavioral fidelity (B+). Blok reports 'up to 87%' — gap is 7pp, typically closed by adding more screens to the analytics event mapping and running 2+ additional calibration iterations.",
+    "narrative": "Behavioral fidelity: 80% (grade B+). Weakest component: holdout validation (29%). Held-out CALIB Δ 7.1pp vs threshold 5.0pp — poor generalisation — model may be overfitting to training sessions.",
+    "computed_at": "2026-04-11T11:52:22.424549"
+  },
+  "emotion_profiles": {
+    "mobile_number": {
+      "node_id": "mobile_number",
+      "state_distribution": {
+        "skeptical": 0.967,
+        "suspicious": 0.033
+      },
+      "valence": -1.0,
+      "arousal": 0.0,
+      "anxiety_score": 0.705,
+      "confusion_score": 0.0,
+      "value_satisfaction": 0.0,
+      "sample_size": 60,
+      "top_friction_themes": [
+        "WhatsApp/UPI identity at risk — not comfortable sharing",
+        "Linking phone number to astrology app creates social stigma anxiety"
+      ]
+    },
+    "otp_verify": {
+      "node_id": "otp_verify",
+      "state_distribution": {
+        "hesitant": 1.0
+      },
+      "valence": -1.0,
+      "arousal": 0.0,
+      "anxiety_score": 0.6,
+      "confusion_score": 0.0,
+      "value_satisfaction": 0.0,
+      "sample_size": 56,
+      "top_friction_themes": [
+        "OTP delay frustrating",
+        "SMS not received"
+      ]
+    },
+    "name_input": {
+      "node_id": "name_input",
+      "state_distribution": {
+        "cautious": 1.0
+      },
+      "valence": -1.0,
+      "arousal": 0.0,
+      "anxiety_score": 0.45,
+      "confusion_score": 0.0,
+      "value_satisfaction": 0.0,
+      "sample_size": 55,
+      "top_friction_themes": [
+        "Expected chat immediately",
+        "Surprised onboarding is multi-step"
+      ]
+    },
+    "gender_select": {
+      "node_id": "gender_select",
+      "state_distribution": {
+        "uncomfortable": 1.0
+      },
+      "valence": -1.0,
+      "arousal": 0.0,
+      "anxiety_score": 0.55,
+      "confusion_score": 0.0,
+      "value_satisfaction": 0.0,
+      "sample_size": 53,
+      "top_friction_themes": [
+        "Binary-only options feel exclusionary"
+      ]
+    },
+    "marital_status": {
+      "node_id": "marital_status",
+      "state_distribution": {
+        "uncomfortable": 0.981,
+        "worried": 0.019
+      },
+      "valence": -1.0,
+      "arousal": 0.0,
+      "anxiety_score": 0.557,
+      "confusion_score": 0.0,
+      "value_satisfaction": 0.0,
+      "sample_size": 52,
+      "top_friction_themes": [
+        "'Separated' option missing",
+        "Suspicious of data use for targeting"
+      ]
+    },
+    "dob_picker": {
+      "node_id": "dob_picker",
+      "state_distribution": {
+        "frustrated": 0.98,
+        "overwhelmed": 0.02
+      },
+      "valence": -0.98,
+      "arousal": 1.0,
+      "anxiety_score": 0.0,
+      "confusion_score": 0.018,
+      "value_satisfaction": 0.0,
+      "sample_size": 50,
+      "top_friction_themes": [
+        "Don't know Gregorian DOB — only Hindu calendar",
+        "Calendar scroll-backwards months UI very slow for 1980s/90s users"
+      ]
+    },
+    "time_of_birth": {
+      "node_id": "time_of_birth",
+      "state_distribution": {
+        "anxious": 1.0
+      },
+      "valence": -1.0,
+      "arousal": 1.0,
+      "anxiety_score": 1.0,
+      "confusion_score": 0.0,
+      "value_satisfaction": 0.0,
+      "sample_size": 45,
+      "top_friction_themes": [
+        "Don't know exact birth time, no approximate option",
+        "Unsure whether to use IST or current timezone"
+      ]
+    },
+    "place_of_birth": {
+      "node_id": "place_of_birth",
+      "state_distribution": {
+        "frustrated": 1.0
+      },
+      "valence": -1.0,
+      "arousal": 1.0,
+      "anxiety_score": 0.0,
+      "confusion_score": 0.0,
+      "value_satisfaction": 0.0,
+      "sample_size": 42,
+      "top_friction_themes": [
+        "City not in dropdown — Tier-2/3 city or NRI",
+        "No search field or typo tolerance"
+      ]
+    },
+    "journey_purpose": {
+      "node_id": "journey_purpose",
+      "state_distribution": {
+        "confused": 0.974,
+        "frustrated": 0.026
+      },
+      "valence": -0.026,
+      "arousal": 0.026,
+      "anxiety_score": 0.0,
+      "confusion_score": 0.974,
+      "value_satisfaction": 0.0,
+      "sample_size": 38,
+      "top_friction_themes": [
+        "Only 3 options: Marriage/Career/Relationship — my concern is health",
+        "9 screens of onboarding to reach this narrow option list"
+      ]
+    },
+    "ai_chat": {
+      "node_id": "ai_chat",
+      "state_distribution": {
+        "skeptical": 0.129,
+        "satisfied": 0.871
+      },
+      "valence": 0.742,
+      "arousal": 0.0,
+      "anxiety_score": 0.09,
+      "confusion_score": 0.0,
+      "value_satisfaction": 0.784,
+      "sample_size": 31,
+      "top_friction_themes": [
+        "Generic Rahu/Saturn planetary analysis doesn't answer 'Does he miss me?'",
+        "Expected personalised advice, got generic transit report"
+      ]
+    }
+  },
+  "emotion_signals": {
+    "mobile_number": {
+      "node_id": "mobile_number",
+      "sim_anxiety": 0.705,
+      "sim_confusion": 0.0,
+      "sim_valence": -1.0,
+      "expected_anxiety": 0.20789473684210524,
+      "expected_confusion": 0.08210526315789472,
+      "mismatch_score": 0.29,
+      "context_injection": "EMOTION CONTEXT FOR THIS SCREEN (derived from real user analytics):\n  Real users navigate this screen comfortably — the design and messaging address most concerns upfront. Your anxieties from prior screens may ease here.\n  Common real-user friction at this screen: WhatsApp/UPI identity at risk — not comfortable sharing; Linking phone number to astrology app creates social stigma anxiety.\n  Calibrate your emotional_state, trust_score, clarity_score, and value_perception_score to reflect this authentic user experience before scoring."
+    },
+    "otp_verify": {
+      "node_id": "otp_verify",
+      "sim_anxiety": 0.6,
+      "sim_confusion": 0.0,
+      "sim_valence": -1.0,
+      "expected_anxiety": 0.05,
+      "expected_confusion": 0.03,
+      "mismatch_score": 0.29,
+      "context_injection": "EMOTION CONTEXT FOR THIS SCREEN (derived from real user analytics):\n  Real users navigate this screen comfortably — the design and messaging address most concerns upfront. Your anxieties from prior screens may ease here.\n  Common real-user friction at this screen: OTP delay frustrating; SMS not received.\n  Calibrate your emotional_state, trust_score, clarity_score, and value_perception_score to reflect this authentic user experience before scoring."
+    },
+    "name_input": {
+      "node_id": "name_input",
+      "sim_anxiety": 0.45,
+      "sim_confusion": 0.0,
+      "sim_valence": -1.0,
+      "expected_anxiety": 0.05,
+      "expected_confusion": 0.03,
+      "mismatch_score": 0.215,
+      "context_injection": "EMOTION CONTEXT FOR THIS SCREEN (derived from real user analytics):\n  Real users navigate this screen comfortably — the design and messaging address most concerns upfront. Your anxieties from prior screens may ease here.\n  Common real-user friction at this screen: Expected chat immediately; Surprised onboarding is multi-step.\n  Calibrate your emotional_state, trust_score, clarity_score, and value_perception_score to reflect this authentic user experience before scoring."
+    },
+    "gender_select": {
+      "node_id": "gender_select",
+      "sim_anxiety": 0.55,
+      "sim_confusion": 0.0,
+      "sim_valence": -1.0,
+      "expected_anxiety": 0.05,
+      "expected_confusion": 0.03,
+      "mismatch_score": 0.265,
+      "context_injection": "EMOTION CONTEXT FOR THIS SCREEN (derived from real user analytics):\n  Real users navigate this screen comfortably — the design and messaging address most concerns upfront. Your anxieties from prior screens may ease here.\n  Common real-user friction at this screen: Binary-only options feel exclusionary.\n  Calibrate your emotional_state, trust_score, clarity_score, and value_perception_score to reflect this authentic user experience before scoring."
+    },
+    "marital_status": {
+      "node_id": "marital_status",
+      "sim_anxiety": 0.557,
+      "sim_confusion": 0.0,
+      "sim_valence": -1.0,
+      "expected_anxiety": 0.05,
+      "expected_confusion": 0.03,
+      "mismatch_score": 0.269,
+      "context_injection": "EMOTION CONTEXT FOR THIS SCREEN (derived from real user analytics):\n  Real users navigate this screen comfortably — the design and messaging address most concerns upfront. Your anxieties from prior screens may ease here.\n  Common real-user friction at this screen: 'Separated' option missing; Suspicious of data use for targeting.\n  Calibrate your emotional_state, trust_score, clarity_score, and value_perception_score to reflect this authentic user experience before scoring."
+    },
+    "dob_picker": {
+      "node_id": "dob_picker",
+      "sim_anxiety": 0.0,
+      "sim_confusion": 0.018,
+      "sim_valence": -0.98,
+      "expected_anxiety": 0.05,
+      "expected_confusion": 0.03,
+      "mismatch_score": 0.031,
+      "context_injection": ""
+    },
+    "time_of_birth": {
+      "node_id": "time_of_birth",
+      "sim_anxiety": 1.0,
+      "sim_confusion": 0.0,
+      "sim_valence": -1.0,
+      "expected_anxiety": 0.05,
+      "expected_confusion": 0.03,
+      "mismatch_score": 0.49,
+      "context_injection": "EMOTION CONTEXT FOR THIS SCREEN (derived from real user analytics):\n  Real users navigate this screen comfortably — the design and messaging address most concerns upfront. Your anxieties from prior screens may ease here.\n  Common real-user friction at this screen: Don't know exact birth time, no approximate option; Unsure whether to use IST or current timezone.\n  Calibrate your emotional_state, trust_score, clarity_score, and value_perception_score to reflect this authentic user experience before scoring."
+    },
+    "place_of_birth": {
+      "node_id": "place_of_birth",
+      "sim_anxiety": 0.0,
+      "sim_confusion": 0.0,
+      "sim_valence": -1.0,
+      "expected_anxiety": 0.05,
+      "expected_confusion": 0.03,
+      "mismatch_score": 0.04,
+      "context_injection": ""
+    },
+    "journey_purpose": {
+      "node_id": "journey_purpose",
+      "sim_anxiety": 0.0,
+      "sim_confusion": 0.974,
+      "sim_valence": -0.026,
+      "expected_anxiety": 0.18559322033898304,
+      "expected_confusion": 0.06203389830508474,
+      "mismatch_score": 0.549,
+      "context_injection": "EMOTION CONTEXT FOR THIS SCREEN (derived from real user analytics):\n  Real users are somewhat more cautious here than the screen might suggest. A mild hesitation or check-in with yourself is authentic.\n  Real users find this screen clearer than similar flows. The design communicates intent well; your clarity score should reflect that.\n  Common real-user friction at this screen: Only 3 options: Marriage/Career/Relationship — my concern is health; 9 screens of onboarding to reach this narrow option list.\n  Calibrate your emotional_state, trust_score, clarity_score, and value_perception_score to reflect this authentic user experience before scoring."
+    },
+    "ai_chat": {
+      "node_id": "ai_chat",
+      "sim_anxiety": 0.09,
+      "sim_confusion": 0.0,
+      "sim_valence": 0.742,
+      "expected_anxiety": 0.2681818181818182,
+      "expected_confusion": 0.13636363636363635,
+      "mismatch_score": 0.157,
+      "context_injection": "EMOTION CONTEXT FOR THIS SCREEN (derived from real user analytics):\n  Real users are somewhat more cautious here than the screen might suggest. A mild hesitation or check-in with yourself is authentic.\n  Common real-user friction at this screen: Generic Rahu/Saturn planetary analysis doesn't answer 'Does he miss me?'; Expected personalised advice, got generic transit report.\n  Calibrate your emotional_state, trust_score, clarity_score, and value_perception_score to reflect this authentic user experience before scoring."
+    }
+  },
+  "created_at": "2026-04-11T11:52:22.424913"
+}

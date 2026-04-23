@@ -1,0 +1,58 @@
+{
+  "simulation_metadata": {
+    "flow_id": "loop_health_healthflex_v1",
+    "flow_name": "Loop Health – Healthflex Enrollment Flow",
+    "timestamp": "2026-02-22T14:09:22.849009",
+    "persona_uuid": "614a5c13-afcd-4a65-bdc1-fedc5d3c3829"
+  },
+  "persona": {
+    "uuid": "614a5c13-afcd-4a65-bdc1-fedc5d3c3829",
+    "occupation": "Software Engineer",
+    "age": 29,
+    "sex": "Male",
+    "location": "Bengaluru Urban, Karnataka",
+    "monthly_income_inr": 120000,
+    "digital_literacy": 8,
+    "purchasing_power_tier": "Mid",
+    "financial_risk_tolerance": "Low",
+    "professional_persona": "Rohan works as a backend software engineer at a mid-size SaaS startup in Bengaluru. He has 5 years of experience, earns ₹1,20,000/month in-hand, and manages a team of 2 interns. He is pragmatic about money – he tracks expenses on a spreadsheet, maxes his 80C via PPF, and is skeptical of any recurring financial commitment without clear ROI. He is married with a 1-year-old daughter. His parents live in Mysuru and are in good health. He knows about health insurance in principle but has never enrolled in a corporate plan before – he relied on his parents' policy until last year.",
+    "cultural_background": "Rohan is from a middle-class Brahmin family. His upbringing emphasized frugality – his father retired as a school headmaster. He respects value-for-money purchases and feels mild guilt about luxury spends like gym memberships."
+  },
+  "journey": {
+    "persona_uuid": "614a5c13-afcd-4a65-bdc1-fedc5d3c3829",
+    "flow_id": "loop_health_healthflex_v1",
+    "path_taken": [
+      "welcome"
+    ],
+    "completed_flow": false,
+    "dropped_off_at_node": "welcome",
+    "drop_off_reason": "Simulation error: RetryError[<Future at 0x10c99f890 state=finished raised RuntimeError>]",
+    "total_time_seconds": 5,
+    "key_selections": {},
+    "final_price_inr": null,
+    "overall_monologue": "[Monologue generation failed: RetryError[<Future at 0x10cb8d950 state=finished raised RuntimeError>]]",
+    "metadata": {},
+    "decisions": [
+      {
+        "node_id": "welcome",
+        "view_name": "Welcome – Unlimited Healthcare from Top 10% Doctors",
+        "node_type": "LINEAR",
+        "step_type": "MANDATORY",
+        "selected_choice": "DROP_OFF",
+        "decision_outcome": "DROP_OFF",
+        "next_node_id": null,
+        "selected_option_detail": "Technical error during simulation",
+        "reasoning": "RetryError[<Future at 0x10c99f890 state=finished raised RuntimeError>]",
+        "internal_monologue": "Something went wrong and I couldn't proceed.",
+        "drop_off_reason": "Simulation error: RetryError[<Future at 0x10c99f890 state=finished raised RuntimeError>]",
+        "trust_score": 5,
+        "clarity_score": 5,
+        "value_perception_score": 5,
+        "emotional_state": "confused",
+        "time_spent_seconds": 5,
+        "friction_points": [],
+        "prior_context_summary": "Journey so far: This is the first screen."
+      }
+    ]
+  }
+}

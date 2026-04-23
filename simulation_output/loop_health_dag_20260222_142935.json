@@ -1,0 +1,184 @@
+{
+  "simulation_metadata": {
+    "flow_id": "loop_health_healthflex_v2",
+    "flow_name": "Loop Health – Healthflex Enrollment Flow",
+    "timestamp": "2026-02-22T14:29:35.602939",
+    "persona_uuid": "1b6a4a2c-c33f-483f-8856-7f2ea08b3a4f"
+  },
+  "persona": {
+    "uuid": "1b6a4a2c-c33f-483f-8856-7f2ea08b3a4f",
+    "occupation": "Software Engineer",
+    "age": 29,
+    "sex": "Male",
+    "location": "Bengaluru Urban, Karnataka",
+    "monthly_income_inr": 120000,
+    "digital_literacy": 8,
+    "purchasing_power_tier": "Mid",
+    "financial_risk_tolerance": "Low",
+    "professional_persona": "Rohan works as a backend software engineer at a mid-size SaaS startup in Bengaluru. He has 5 years of experience, earns ₹1,20,000/month in-hand, and manages a team of 2 interns. He is pragmatic about money – he tracks expenses on a spreadsheet, maxes his 80C via PPF, and is skeptical of any recurring financial commitment without clear ROI. He is married with a 1-year-old daughter. His parents live in Mysuru and are in good health. He knows about health insurance in principle but has never enrolled in a corporate plan before – he relied on his parents' policy until last year.",
+    "cultural_background": "Rohan is from a middle-class Brahmin family. His upbringing emphasized frugality – his father retired as a school headmaster. He respects value-for-money purchases and feels mild guilt about luxury spends like gym memberships."
+  },
+  "journey": {
+    "persona_uuid": "1b6a4a2c-c33f-483f-8856-7f2ea08b3a4f",
+    "flow_id": "loop_health_healthflex_v2",
+    "path_taken": [
+      "welcome",
+      "features",
+      "registration_intro",
+      "plan_selection",
+      "addons_gold",
+      "checkout_gold_no_addon"
+    ],
+    "completed_flow": false,
+    "dropped_off_at_node": "checkout_gold_no_addon",
+    "drop_off_reason": "High EMI amount relative to my monthly income",
+    "total_time_seconds": 450,
+    "key_selections": {
+      "plan": "Gold",
+      "plan_detail": "Gold plan with ₹5L cover at ₹19,894/year including coverage for Self, Spouse, 2 Kids, and Parents/In-Laws",
+      "enrollment": "ABANDONED at checkout"
+    },
+    "final_price_inr": "₹19,894,",
+    "overall_monologue": "When I first saw the offer for unlimited healthcare from the top 10% doctors, I was definitely intrigued. I mean, who wouldn't want access to the best medical care, right? But I wished there was more clarity on what exactly that meant for me. As I navigated through the enrollment flow, I found the UI clean and professional, which gave me a sense of trust. However, I did wish there was more information on things like response times for claims support.\n\nWhen it came to choosing my plan, I initially leaned towards the Silver plan for its higher coverage amount. But the Gold plan ended up winning me over with its parental coverage and cataract benefits. As I moved through the process, I almost stopped when I saw the EMI amount for the Gold plan. It was a significant chunk of my monthly income, and I needed to make sure I could comfortably afford it.\n\nUltimately, the high EMI amount relative to my income is what led me to abandon the enrollment at the checkout stage. I just couldn't justify that kind of financial strain. Looking back, I appreciate Loop Health's offering and the smooth enrollment process, but the pricing just didn't align with my current financial situation. Maybe in the future, when I'm earning more, I'll reconsider. But for now, it's a pass.",
+    "metadata": {},
+    "decisions": [
+      {
+        "node_id": "welcome",
+        "view_name": "Welcome – Unlimited Healthcare from Top 10% Doctors",
+        "node_type": "LINEAR",
+        "step_type": "MANDATORY",
+        "selected_choice": "CONTINUE",
+        "decision_outcome": "CONTINUE",
+        "next_node_id": "features",
+        "selected_option_detail": "Proceeding with the enrollment process without immediate pricing information or clear explanation of 'top 10% doctors'",
+        "reasoning": "As a Software Engineer with a pragmatic approach to money, I value healthcare benefits and preventive care. I am willing to explore further to understand the full offering before making a decision.",
+        "internal_monologue": "I wish there was more clarity on what 'top 10% doctors' means and how it benefits me. However, the promise of unlimited healthcare from reputable doctors is appealing. I'll trust the process for now.",
+        "drop_off_reason": null,
+        "trust_score": 7,
+        "clarity_score": 6,
+        "value_perception_score": 8,
+        "emotional_state": "Curious",
+        "time_spent_seconds": 60,
+        "friction_points": [
+          "No immediate pricing information",
+          "Lack of clarity on 'top 10% doctors'"
+        ],
+        "prior_context_summary": "Journey so far: This is the first screen."
+      },
+      {
+        "node_id": "features",
+        "view_name": "Family Coverage Features",
+        "node_type": "LINEAR",
+        "step_type": "MANDATORY",
+        "selected_choice": "CONTINUE",
+        "decision_outcome": "CONTINUE",
+        "next_node_id": "registration_intro",
+        "selected_option_detail": "Proceeding with the enrollment process without immediate pricing information or clear explanation of claims support feature",
+        "reasoning": "I am intrigued by the 24x7 claims support feature mentioned on this screen, which could be beneficial for me in case of any health emergencies. I am willing to continue to explore more about this service.",
+        "internal_monologue": "I wish there was more information about the response times of the claims support team. But the idea of having round-the-clock assistance is reassuring, especially considering my busy work schedule and the potential need for quick assistance in medical emergencies.",
+        "drop_off_reason": null,
+        "trust_score": 8,
+        "clarity_score": 7,
+        "value_perception_score": 8,
+        "emotional_state": "Intrigued",
+        "time_spent_seconds": 60,
+        "friction_points": [
+          "Lack of specific information on response times",
+          "Desire for more detailed pricing info"
+        ],
+        "prior_context_summary": "Journey so far (your prior selections and reactions):\n  • welcome: Proceeding with the enrollment process without immediate pricing information or clear explanation of 'top 10% doctors'"
+      },
+      {
+        "node_id": "registration_intro",
+        "view_name": "Easy Registration – Get Started",
+        "node_type": "LINEAR",
+        "step_type": "MANDATORY",
+        "selected_choice": "CONTINUE",
+        "decision_outcome": "CONTINUE",
+        "next_node_id": "plan_selection",
+        "selected_option_detail": "Proceeding with the enrollment process without immediate pricing information",
+        "reasoning": "I am willing to continue as the emphasis on quick enrollment and peace of mind aligns with my current goal of securing health coverage for my family.",
+        "internal_monologue": "The clean and professional UI gives me a sense of trust, but I wish there was at least a hint about the total steps involved. However, the promise of coverage and peace of mind is compelling.",
+        "drop_off_reason": null,
+        "trust_score": 8,
+        "clarity_score": 7,
+        "value_perception_score": 8,
+        "emotional_state": "Curious",
+        "time_spent_seconds": 60,
+        "friction_points": [
+          "Lack of immediate pricing information",
+          "No indication of total steps involved"
+        ],
+        "prior_context_summary": "Journey so far (your prior selections and reactions):\n  • welcome: Proceeding with the enrollment process without immediate pricing information or clear explanation of 'top 10% doctors'\n  • features: Proceeding with the enrollment process without immediate pricing information or clear explanation of claims support feature"
+      },
+      {
+        "node_id": "plan_selection",
+        "view_name": "Choose Your Health Insurance Plan",
+        "node_type": "BRANCH",
+        "step_type": "MANDATORY",
+        "selected_choice": "Gold",
+        "decision_outcome": "BRANCH:Gold",
+        "next_node_id": "addons_gold",
+        "selected_option_detail": "Gold plan with ₹5L cover at ₹19,894/year including coverage for Self, Spouse, 2 Kids, and Parents/In-Laws",
+        "reasoning": "I choose the Gold plan as it offers comprehensive coverage for my entire family at a reasonable cost, including coverage for my parents/in-laws. The additional benefits like cataract coverage are also appealing.",
+        "internal_monologue": "I initially considered the Silver plan for its higher coverage amount, but the Gold plan's inclusion of parental coverage and cataract benefits make it a more suitable choice for my family's healthcare needs. The peace of mind of having my parents covered is a significant factor for me.",
+        "drop_off_reason": null,
+        "trust_score": 8,
+        "clarity_score": 7,
+        "value_perception_score": 9,
+        "emotional_state": "Content",
+        "time_spent_seconds": 90,
+        "friction_points": [
+          "Room rent calculations (% vs actual)",
+          "Explanation of medical terms"
+        ],
+        "prior_context_summary": "Journey so far (your prior selections and reactions):\n  • welcome: Proceeding with the enrollment process without immediate pricing information or clear explanation of 'top 10% doctors'\n  • features: Proceeding with the enrollment process without immediate pricing information or clear explanation of claims support feature\n  • registration_intro: Proceeding with the enrollment process without immediate pricing information"
+      },
+      {
+        "node_id": "addons_gold",
+        "view_name": "Add-Ons – Wellness Benefits (Gold plan, base ₹19,894)",
+        "node_type": "OPTIONAL_JUNCTION",
+        "step_type": "OPTIONAL",
+        "selected_choice": "SKIP",
+        "decision_outcome": "CONTINUE",
+        "next_node_id": "checkout_gold_no_addon",
+        "selected_option_detail": "Proceed with Gold plan only, no add-ons. Total to Pay ₹19,894, EMI ₹6,632/month.",
+        "reasoning": "I will skip the add-ons as the Cult Elite Membership is expensive and the gym membership may not be suitable for me. I prefer to stick with the base Gold plan for now.",
+        "internal_monologue": "The Cult Elite Membership seems tempting but the additional cost and the uncertainty of using the gym membership make me hesitant. I'll play it safe and stick with the base plan for now.",
+        "drop_off_reason": null,
+        "trust_score": 7,
+        "clarity_score": 8,
+        "value_perception_score": 6,
+        "emotional_state": "Cautious",
+        "time_spent_seconds": 90,
+        "friction_points": [
+          "Expensive add-on cost",
+          "Uncertainty about gym membership benefit"
+        ],
+        "prior_context_summary": "Journey so far (your prior selections and reactions):\n  • welcome: Proceeding with the enrollment process without immediate pricing information or clear explanation of 'top 10% doctors'\n  • features: Proceeding with the enrollment process without immediate pricing information or clear explanation of claims support feature\n  • registration_intro: Proceeding with the enrollment process without immediate pricing information\n  • plan_selection: Gold plan with ₹5L cover at ₹19,894/year including coverage for Self, Spouse, 2 Kids, and Parents/In-Laws"
+      },
+      {
+        "node_id": "checkout_gold_no_addon",
+        "view_name": "Confirm Enrollment – Gold Plan Only = ₹19,894",
+        "node_type": "TERMINAL",
+        "step_type": "MANDATORY",
+        "selected_choice": "DROP_OFF",
+        "decision_outcome": "DROP_OFF",
+        "next_node_id": null,
+        "selected_option_detail": "Choosing to Save as Draft / abandon",
+        "reasoning": "The EMI amount of ₹6,632/month for 3 months is higher than I initially anticipated. I need to reevaluate my budget before committing to this expense.",
+        "internal_monologue": "I was ready to click 'Complete Registration' but seeing the EMI amount gave me pause. It's a significant chunk of my monthly income. I need to ensure I can comfortably manage this additional expense before finalizing enrollment.",
+        "drop_off_reason": "High EMI amount relative to my monthly income",
+        "trust_score": 8,
+        "clarity_score": 9,
+        "value_perception_score": 7,
+        "emotional_state": "Thoughtful",
+        "time_spent_seconds": 90,
+        "friction_points": [
+          "High EMI amount for mid-income users"
+        ],
+        "prior_context_summary": "Journey so far (your prior selections and reactions):\n  • welcome: Proceeding with the enrollment process without immediate pricing information or clear explanation of 'top 10% doctors'\n  • features: Proceeding with the enrollment process without immediate pricing information or clear explanation of claims support feature\n  • registration_intro: Proceeding with the enrollment process without immediate pricing information\n  • plan_selection: Gold plan with ₹5L cover at ₹19,894/year including coverage for Self, Spouse, 2 Kids, and Parents/In-Laws\n  • addons_gold: Proceed with Gold plan only, no add-ons. Total to Pay ₹19,894, EMI ₹6,632/month."
+      }
+    ]
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "flow_id": "superastro_onboarding_v1",
+  "flow_name": "SuperAstro — AI Astrology Onboarding",
+  "start_node_id": "mobile_number",
+  "nodes": {
+
+    "mobile_number": {
+      "node_id": "mobile_number",
+      "image_path": "product_flow/superastro/screens/Screen 2.png",
+      "view_name": "Intro + Mobile Number",
+      "step_type": "MANDATORY",
+      "node_type": "LINEAR",
+      "allow_drop_off": true,
+      "choices": [
+        { "label": "CONTINUE",  "next_node_id": "otp_verify",  "description": "Enter mobile number and tap Get OTP" },
+        { "label": "DROP_OFF",  "next_node_id": null,           "description": "Leave — unwilling to share phone number" }
+      ],
+      "context_hint": "First screen after the video ad. User must provide their mobile number to register. Astrology carries social stigma — linking a phone number (which is tied to UPI, WhatsApp, professional identity) to an astrology app creates privacy anxiety. The ad promised 'Chat NOW at ₹1' but this is the gate."
+    },
+
+    "otp_verify": {
+      "node_id": "otp_verify",
+      "image_path": "product_flow/superastro/screens/Screen 3.png",
+      "view_name": "OTP Verification",
+      "step_type": "MANDATORY",
+      "node_type": "LINEAR",
+      "allow_drop_off": true,
+      "choices": [
+        { "label": "CONTINUE",  "next_node_id": "name_input",  "description": "Enter the 6-digit OTP received via SMS" },
+        { "label": "DROP_OFF",  "next_node_id": null,           "description": "OTP not received, distracted, or lost motivation" }
+      ],
+      "context_hint": "Standard OTP screen. Auto-read OTP expected but may fail. Low friction for committed users but acts as a motivation filter — users who were on the fence about giving their number may use OTP delay as an exit."
+    },
+
+    "name_input": {
+      "node_id": "name_input",
+      "image_path": "product_flow/superastro/screens/Screen 4.png",
+      "view_name": "Name Entry",
+      "step_type": "MANDATORY",
+      "node_type": "LINEAR",
+      "allow_drop_off": true,
+      "choices": [
+        { "label": "CONTINUE",  "next_node_id": "gender_select",  "description": "Enter name and proceed" },
+        { "label": "DROP_OFF",  "next_node_id": null,              "description": "Realise onboarding is long and exit" }
+      ],
+      "context_hint": "Simple name entry. Low friction but first sign of onboarding length — users begin to anticipate how many more screens remain. Users who expected instant chat access may start to fatigue here."
+    },
+
+    "gender_select": {
+      "node_id": "gender_select",
+      "image_path": "product_flow/superastro/screens/Screen 5.png",
+      "view_name": "Gender Selection",
+      "step_type": "MANDATORY",
+      "node_type": "LINEAR",
+      "allow_drop_off": true,
+      "choices": [
+        { "label": "CONTINUE",  "next_node_id": "marital_status",  "description": "Select gender (Male/Female only)" },
+        { "label": "DROP_OFF",  "next_node_id": null,               "description": "Binary-only options feel exclusionary" }
+      ],
+      "context_hint": "Binary gender selector — Male or Female only. No non-binary option. Astrology's gendered chart interpretation (Manglik dosha, kundli matching) means gender is functionally required, but the binary constraint may alienate progressive users."
+    },
+
+    "marital_status": {
+      "node_id": "marital_status",
+      "image_path": "product_flow/superastro/screens/Screen 6.png",
+      "view_name": "Marital Status",
+      "step_type": "MANDATORY",
+      "node_type": "LINEAR",
+      "allow_drop_off": true,
+      "choices": [
+        { "label": "CONTINUE",  "next_node_id": "dob_picker",  "description": "Select marital status and continue" },
+        { "label": "DROP_OFF",  "next_node_id": null,           "description": "Options don't reflect situation (separated/divorced) or data motive is suspect" }
+      ],
+      "context_hint": "Marital status selection: Married / Unmarried / Divorced. 'Separated' is missing. For users mid-divorce or recently widowed this screen can trigger emotional distress. Some users also question why an astrology app needs marital status and suspect targeted advertising."
+    },
+
+    "dob_picker": {
+      "node_id": "dob_picker",
+      "image_path": "product_flow/superastro/screens/Screen 7.png",
+      "view_name": "Date of Birth",
+      "step_type": "MANDATORY",
+      "node_type": "LINEAR",
+      "allow_drop_off": true,
+      "choices": [
+        { "label": "CONTINUE",  "next_node_id": "time_of_birth",  "description": "Use the calendar scroll picker to enter DOB" },
+        { "label": "DROP_OFF",  "next_node_id": null,              "description": "Date picker UI too frustrating or user doesn't know their Gregorian DOB" }
+      ],
+      "context_hint": "Calendar scroll DOB picker — requires scrolling backwards month-by-month with no year shortcut. Users born in the 1980s-1990s must scroll through 360-480 months. Some older users only know their birth date in the Hindu calendar (Vikram Samvat) and cannot convert. High cognitive load screen."
+    },
+
+    "time_of_birth": {
+      "node_id": "time_of_birth",
+      "image_path": "product_flow/superastro/screens/Screen 8.png",
+      "view_name": "Time of Birth",
+      "step_type": "MANDATORY",
+      "node_type": "LINEAR",
+      "allow_drop_off": true,
+      "choices": [
+        { "label": "CONTINUE",  "next_node_id": "place_of_birth",  "description": "Enter exact birth time (required for kundli accuracy)" },
+        { "label": "DROP_OFF",  "next_node_id": null,               "description": "Don't know birth time and no skip/approximate option visible" }
+      ],
+      "context_hint": "Exact time of birth required for Vedic chart accuracy (lagna/ascendant). No 'I don't know' or 'approximate' option shown prominently. NRI users unsure whether to enter IST or their current local time. Older users may need to call family to retrieve this — friction = abandonment."
+    },
+
+    "place_of_birth": {
+      "node_id": "place_of_birth",
+      "image_path": "product_flow/superastro/screens/Screen 9.png",
+      "view_name": "Place of Birth",
+      "step_type": "MANDATORY",
+      "node_type": "LINEAR",
+      "allow_drop_off": true,
+      "choices": [
+        { "label": "CONTINUE",  "next_node_id": "journey_purpose",  "description": "Select city from dropdown" },
+        { "label": "DROP_OFF",  "next_node_id": null,                "description": "City not in dropdown — NRI or Tier-2/3 city user structurally blocked" }
+      ],
+      "context_hint": "City-of-birth dropdown — no search field, no typo tolerance, no international cities. NRI users born outside India cannot proceed. Users from Tier-2/3 cities (Motihari, Bhilai, Jamnagar) find their city missing. No manual lat/long fallback. This is a hard blocker for ~10% of the target market."
+    },
+
+    "journey_purpose": {
+      "node_id": "journey_purpose",
+      "image_path": "product_flow/superastro/screens/Screen 10.png",
+      "view_name": "Journey Purpose",
+      "step_type": "MANDATORY",
+      "node_type": "LINEAR",
+      "allow_drop_off": true,
+      "choices": [
+        { "label": "CONTINUE",  "next_node_id": "ai_chat",  "description": "Select your astrological concern: Marriage / Career / Relationship" },
+        { "label": "DROP_OFF",  "next_node_id": null,        "description": "None of the 3 options match the user's actual concern" }
+      ],
+      "context_hint": "Only 3 purpose options: Marriage, Career, Relationship. Users with health concerns, family disputes, spiritual growth needs, visa/immigration questions, financial decisions, or educational guidance find nothing that fits. This is screen 9 of 10 — drop-offs here represent high-intent users who were willing to complete the whole form but couldn't find their concern listed."
+    },
+
+    "ai_chat": {
+      "node_id": "ai_chat",
+      "image_path": "product_flow/superastro/screens/Screen 1.png",
+      "view_name": "AI Chat — Mahesh Ji",
+      "step_type": "MANDATORY",
+      "node_type": "TERMINAL",
+      "allow_drop_off": true,
+      "choices": [
+        { "label": "COMPLETE",  "next_node_id": null,  "description": "Satisfied with the AI astrologer's response and continues the session" },
+        { "label": "DROP_OFF",  "next_node_id": null,  "description": "Generic planetary response doesn't match the specific emotional question that drove the user to download" }
+      ],
+      "context_hint": "The moment of truth after 9 onboarding screens. The AI 'Mahesh Ji' delivers a kundli-based response. Users who came from specific ad hooks ('Does he miss me?', 'Career kab set hogi?') expect a direct answer to their specific question. Instead they receive generic planetary transit analysis (Rahu in 7th house, Saturn's dasha). This expectation mismatch drives the final 8.8% drop-off — users who were fully committed abandon at the payoff because the product fails to deliver on the ad's implicit promise."
+    }
+  }
+}

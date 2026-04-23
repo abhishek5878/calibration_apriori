@@ -1,0 +1,42 @@
+# Secrets — never bake into image
+.env
+.env.local
+firebase-credentials.json
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Git
+.git/
+.gitignore
+
+# Tests
+tests/
+
+# Large data files — mount at runtime via docker-compose volumes
+data/
+
+# Product flow images — mount at runtime
+product_flow/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Logs
+*.log
+simulation_output*/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
